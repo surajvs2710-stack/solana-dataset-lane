@@ -1,0 +1,9 @@
+# Solana Dataset Lane
+> Design, registry schema, and DuneSQL query templates for a licence-first
+> Solana dataset discovery lane. Contains no datasets and redistributes no
+> third-party data.
+- README.md: overview and core rules
+- docs/ARCHITECTURE.md: discover → licence-check → register → split → features
+- docs/FEATURE_SPEC.md: past-only feature specification
+- schema/registry.schema.json: registry record schema
+- queries/: hourly/daily Solana aggregate query templates

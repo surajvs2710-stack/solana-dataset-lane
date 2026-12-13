@@ -1,0 +1,5 @@
+data/
+*.jsonl
+!schema/registry.example.jsonl
+.env
+*.key

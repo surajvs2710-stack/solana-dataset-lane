@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dataset registry record (one JSON object per line, JSONL)",
+  "type": "object",
+  "required": ["name", "source", "licence", "status"],
+  "properties": {
+    "name": { "type": "string" },
+    "url": { "type": "string", "format": "uri" },
+    "source": { "type": "string", "description": "Catalogue or provider, e.g. a dataset hub, research archive, or exchange public-data portal" },
+    "licence": { "type": "string", "description": "Licence as stated by the provider; 'unknown' if not stated. Unknown means: do not download or use." },
+    "size": { "type": "string" },
+    "relevance": { "type": "string" },
+    "status": {
+      "type": "string",
+      "description": "Free-form lifecycle status. Suggested prefixes: registered-not-downloaded-*, downloaded, converted-*, blocked-*"
+    },
+    "rows": { "type": ["integer", "string"] },
+    "coverage": { "type": "string", "description": "Time coverage of the data, if known" },
+    "sha256": { "type": "string" },
+    "checksum_verified": { "type": "boolean" },
+    "note": { "type": "string" }
+  },
+  "additionalProperties": true
+}
